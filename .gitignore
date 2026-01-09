@@ -1,0 +1,15 @@
+# Build artifacts
+/build/
+/CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# JUCE generated
+/JuceLibraryCode/
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode/
