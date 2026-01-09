@@ -12,4 +12,5 @@ Makefile
 .DS_Store
 
 # Editor
-.vscode/
+.vscode/*
+!.vscode/extensions.json
